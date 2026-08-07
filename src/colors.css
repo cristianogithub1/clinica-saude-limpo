@@ -1,0 +1,298 @@
+/* Paleta de Cores - Azul Corporativo Vibrante */
+:root {
+  /* Cores Primárias */
+  --primary-color: #0066cc;          /* Azul corporativo vibrante */
+  --primary-light: #0080ff;          /* Azul mais claro */
+  --primary-dark: #0052a3;           /* Azul mais escuro */
+  --primary-soft: #e6f0ff;           /* Azul muito claro para backgrounds */
+  
+  /* Cores Secundárias */
+  --secondary-color: #00aa44;        /* Verde vibrante */
+  --secondary-light: #00cc55;        /* Verde mais claro */
+  --secondary-dark: #008833;         /* Verde mais escuro */
+  --secondary-soft: #e6f5ed;         /* Verde muito claro para backgrounds */
+  
+  /* Cores de Alertas e Status */
+  --danger-color: #ff3333;           /* Vermelho vibrante */
+  --danger-light: #ff6666;           /* Vermelho mais claro */
+  --danger-dark: #cc0000;            /* Vermelho mais escuro */
+  --danger-soft: #ffe6e6;            /* Vermelho muito claro para backgrounds */
+  
+  --warning-color: #ff9900;          /* Laranja vibrante */
+  --warning-light: #ffb333;          /* Laranja mais claro */
+  --warning-dark: #cc7a00;           /* Laranja mais escuro */
+  --warning-soft: #fff0e6;           /* Laranja muito claro para backgrounds */
+  
+  --success-color: #00aa44;          /* Verde de sucesso (mesmo que secondary) */
+  --success-light: #00cc55;
+  --success-dark: #008833;
+  --success-soft: #e6f5ed;
+  
+  /* Cores de Cinzas */
+  --gray-dark: #333333;              /* Cinza escuro (textos principais) */
+  --gray-medium: #666666;            /* Cinza médio */
+  --gray-light: #999999;             /* Cinza claro */
+  --gray-lighter: #cccccc;           /* Cinza muito claro (bordas) */
+  --gray-lightest: #f5f5f5;          /* Cinza quase branco (backgrounds) */
+  
+  /* Cores de Fundo */
+  --bg-white: #ffffff;
+  --bg-light: #f9f9f9;
+  --bg-lighter: #f5f5f5;
+  
+  /* Bootstrap Override - Mapeamento com nossas cores */
+  --bs-primary: #0066cc;
+  --bs-secondary: #00aa44;
+  --bs-danger: #ff3333;
+  --bs-warning: #ff9900;
+  --bs-success: #00aa44;
+}
+
+/* Aplicar cores ao body */
+body {
+  color: var(--gray-dark);
+  background-color: var(--bg-white);
+}
+
+/* Temas de Botões */
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.btn-secondary {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary-dark);
+  border-color: var(--secondary-dark);
+}
+
+.btn-danger {
+  background-color: var(--danger-color);
+  border-color: var(--danger-color);
+}
+
+.btn-danger:hover {
+  background-color: var(--danger-dark);
+  border-color: var(--danger-dark);
+}
+
+.btn-warning {
+  background-color: var(--warning-color);
+  border-color: var(--warning-color);
+}
+
+.btn-warning:hover {
+  background-color: var(--warning-dark);
+  border-color: var(--warning-dark);
+}
+
+.btn-success {
+  background-color: var(--success-color);
+  border-color: var(--success-color);
+}
+
+.btn-success:hover {
+  background-color: var(--success-dark);
+  border-color: var(--success-dark);
+}
+
+/* Temas de Botões Outline */
+.btn-outline-primary {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: white;
+}
+
+.btn-outline-secondary {
+  color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+  color: white;
+}
+
+.btn-outline-danger {
+  color: var(--danger-color);
+  border-color: var(--danger-color);
+}
+
+.btn-outline-danger:hover {
+  background-color: var(--danger-color);
+  border-color: var(--danger-color);
+  color: white;
+}
+
+/* Temas de Badges */
+.badge {
+  font-weight: 500;
+}
+
+.badge.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.badge.bg-secondary {
+  background-color: var(--secondary-color) !important;
+}
+
+.badge.bg-danger {
+  background-color: var(--danger-color) !important;
+}
+
+.badge.bg-warning {
+  background-color: var(--warning-color) !important;
+}
+
+.badge.bg-success {
+  background-color: var(--success-color) !important;
+}
+
+.badge.bg-soft-primary {
+  background-color: var(--primary-soft) !important;
+  color: var(--primary-color) !important;
+}
+
+.badge.bg-soft-secondary {
+  background-color: var(--secondary-soft) !important;
+  color: var(--secondary-color) !important;
+}
+
+.badge.bg-soft-danger {
+  background-color: var(--danger-soft) !important;
+  color: var(--danger-color) !important;
+}
+
+.badge.bg-soft-warning {
+  background-color: var(--warning-soft) !important;
+  color: var(--warning-color) !important;
+}
+
+.badge.bg-soft-success {
+  background-color: var(--success-soft) !important;
+  color: var(--success-color) !important;
+}
+
+/* Temas de Texto */
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.text-secondary {
+  color: var(--secondary-color) !important;
+}
+
+.text-danger {
+  color: var(--danger-color) !important;
+}
+
+.text-warning {
+  color: var(--warning-color) !important;
+}
+
+.text-success {
+  color: var(--success-color) !important;
+}
+
+.text-muted {
+  color: var(--gray-light) !important;
+}
+
+/* Links */
+a {
+  color: var(--primary-color);
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+/* Inputs/Forms */
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem var(--primary-soft);
+}
+
+.form-select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem var(--primary-soft);
+}
+
+/* Cards */
+.card {
+  border-color: var(--gray-lighter);
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 102, 204, 0.075);
+}
+
+.card:hover {
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 102, 204, 0.15);
+}
+
+/* Tables */
+table tbody tr:hover {
+  background-color: var(--primary-soft);
+}
+
+/* Navbar */
+.navbar-brand {
+  color: var(--primary-color) !important;
+  font-weight: bold;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: var(--gray-medium) !important;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+/* Progress bar */
+.progress-bar {
+  background-color: var(--primary-color);
+}
+
+/* Custom utilities */
+.text-primary-light {
+  color: var(--primary-light);
+}
+
+.text-secondary-light {
+  color: var(--secondary-light);
+}
+
+.bg-primary-soft {
+  background-color: var(--primary-soft);
+}
+
+.bg-secondary-soft {
+  background-color: var(--secondary-soft);
+}
+
+.border-primary {
+  border-color: var(--primary-color) !important;
+}
+
+.border-secondary {
+  border-color: var(--secondary-color) !important;
+}
+
+.border-danger {
+  border-color: var(--danger-color) !important;
+}

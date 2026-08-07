@@ -1,0 +1,52 @@
+{
+  "name": "clinica_saude_frontend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "electron/main.js",
+  "homepage": ".",
+  "scripts": {
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "test:ci": "cross-env CI=true react-scripts test --watchAll=false",
+    "eject": "react-scripts eject",
+    "start": "set PORT=3001 && react-scripts start",
+    "dev": "set PORT=3001 && react-scripts start",
+    "verify:supabase": "node scripts/verify-supabase.js",
+    "pack:win": "electron-packager . ClinicaSaude --platform=win32 --arch=x64 --icon=electron/assets/app-icon.ico --overwrite --out=out --prune=true",
+    "dist:win": "npm run build && npm run pack:win"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.0",
+    "axios": "^1.10.0",
+    "bootstrap": "5.3.3",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "3.2.0",
+    "express": "^4.21.2",
+    "pdfkit": "0.15.1",
+    "react": "18.0.0",
+    "react-dom": "18.0.0",
+    "react-router-dom": "^6.30.3",
+    "react-scripts": "5.0.1",
+    "react-toastify": "10.0.6",
+    "web-vitals": "4.2.4"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@testing-library/react": "^16.3.2",
+    "cross-env": "^7.0.3",
+    "electron": "^33.0.2",
+    "electron-packager": "^17.1.2"
+  }
+}

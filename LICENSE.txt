@@ -1,0 +1,6 @@
+LICENCA DE USO - CLINICA SAUDE
+
+Este software e disponibilizado para uso interno da Clinica Saude.
+Nao e permitida redistribuicao sem autorizacao do responsavel pelo sistema.
+
+Copyright (c) 2026 Cristiano

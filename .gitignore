@@ -1,0 +1,60 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# testing
+coverage/
+.cache/
+
+# build outputs
+build/
+dist/
+out/
+release/
+*.tsbuildinfo
+
+# local databases / app data
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# installers and runtime artifacts (large and generated)
+*.exe
+*.msi
+*.zip
+*.7z
+*.tar.gz
+*.rar
+*.dll
+*.pak
+*.bin
+*.dat
+*.snap
+
+# project-specific artifacts
+/clinica_saude.db
+Dependencias/*
+!Dependencias/README_DEPENDENCIAS.txt
